@@ -6,4 +6,4 @@
  ## Las licencias que vamos a usar son 
 
  - 	Creative Commons Atributtion [Aqui](https://co.creativecommons.net/tipos-de-licencias/) 
- - Academic Free License v.1.2. [](https://es.wikipedia.org/wiki/Academic_Free_License/)
+ - Academic Free License v.1.2. [Aqui](https://es.wikipedia.org/wiki/Academic_Free_License/)
