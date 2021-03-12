@@ -1,4 +1,4 @@
-# Levantamiento y Analisis 
+# Levantamiento Y Analisis 
 
  ## ES NECESARIO TENER:
  ### El programador con conocimiento en html y base de datos en mySQL.
