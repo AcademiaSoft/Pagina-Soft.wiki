@@ -4,7 +4,7 @@
     
 ### Que va a llevar como solicitud del cliente es:
     
-- Programador con conocimiento en HTML, CSS Y JavaScript 
+- Programador con conocimiento en HTML, CSS Y JavaScript.
 - Una pestaña solo para (áreas estudiantes). 
 - Una pestaña para el (área administrativa).
 - Caja de comentarios para preguntas e inconvenientes.
