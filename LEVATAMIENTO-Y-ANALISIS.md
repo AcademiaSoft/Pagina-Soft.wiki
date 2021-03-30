@@ -1,11 +1,13 @@
-# Levantamiento Y Analisis 
+# Levantamiento Y Análisis.
 
  ## ES NECESARIO TENER:
- ### El programador con conocimiento en html y base de datos en mySQL.
- ### Un diseñador web con conocimeto en JavaScript y CSS.
- ### Conocimiento de todos los programas que va a ofrecer en el la pagina web para los futuros interesados.
 
-### La elavoracion  de la pagina web estudiantil tiene un tiempo estimado de 8 semanas.
+ ### Dos programadores con conocimiento en HTML, CSS, JavaScript y base de datos en MySQL. 
 
-### En las 4 primeras semanas con colaboracion con el diseñador y el programador tomar  el estilo y los aspectos a seguir con la elavoracion de la aplicacion web, como lo puede ser la forma el rendimiento y el la implementacion de los cusrsos. 
-### En las ultimas 4 semanas tomaremos el tiempo para hacer el diseño visual como las cosas cararcteristicas que el cliente quiere para el capus tomaremos respuesta de como reacionara a diferentes situaciones de congestion de usuarios y solicitudes para el mejoramiento de la base de datos. 
+
+ ### La elaboración de la página web tiene un tiempo estimado 8 semanas.
+
+
+ ### La elaboración de la página web AcademiaSoft esta con un plan de elaboración de dos mitades cada una de ella lleva 4 semanas. En el primer   periodo se llevará a cabo el HTML con su respectiva información relacionándola con el lenguaje de programación JavaScript para un mayor manejo de la interfaz e implementaremos la base de datos en MySQL con el servidor Wampserver64 para el registro de los interesados. 
+### En las últimas 4 semanas se estará hablando con el cliente con respecto a los diseños visuales como las cosas características que el cliente quiere para su página web. Tomaremos diferentes situaciones con respecto a la interacción de la página con el número de usuarios que ingresen.
+ 
