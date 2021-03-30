@@ -2,7 +2,7 @@
   
   ## Para poder realizar los requerimientos de su sitio web.
     
-### Que va a llevar como solicitud del cliente es:
+### Que solicita el cliente para crear la AcademiaSoft:
     
 - Programador con conocimiento en HTML, CSS Y JavaScript.
 - Una pestaña solo para (áreas estudiantes). 
