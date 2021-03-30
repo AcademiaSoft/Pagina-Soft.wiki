@@ -1,24 +1,17 @@
 # CASOS DE USO
 
-  - Aspirante 
+  - Estudiante  
   ```mermaid
   graph TD
 
-    Start --> Stop
-
-  ```
-  - Estudiante 
-   ```mermaid
-  graph TD
-
-    Start --> Stop
-
+     Start --> Look_at_the_website --> registrers --> stop
+    
   ```
   - Docente 
  ```mermaid
   graph TD
 
-    Start --> Stop
+    Start --> Soft_teachers --> stop
 
   ```
   - Area administrativa 
@@ -26,7 +19,7 @@
  ```mermaid
   graph TD
 
-    Start --> Stop
+    Start --> Our_creativity_is_your_success --> Learn_More ---> Stop
 
   ```
   - Registro y control 
@@ -34,6 +27,7 @@
  ```mermaid
   graph TD
 
-    Start --> Stop
+    Start --> Services_3 --> Stop
 
   ```
+  
